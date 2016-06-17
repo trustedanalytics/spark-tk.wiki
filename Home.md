@@ -21,7 +21,7 @@ You should see a `core/target/core-1.0-SNAPSHOT.jar` as well as a bunch of jars 
 
 Now establish the location to the jars
 
-`export SPARKTK_HOME=/full/path/to/spark-tk/core/target`
+`export SPARKTK_HOME=$PWD/core/target`
 
 #### 3.  The python stuff
 
