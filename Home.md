@@ -49,7 +49,7 @@ A quick way to see if things are happy is to build the code and run the tests
 
 `mvn install`
 
-To manually kick off the regression tests, cd to `integration-tests` and run `runtests.sh`  (See the `spark-tk/integration-tests/README.md` for more info)
+To manually kick off the regression tests, cd to `integration-tests` and run `runtests.sh`  (See the [`spark-tk/integration-tests/README.md`](https://github.com/trustedanalytics/spark-tk/blob/master/integration-tests/README.md) for more info)
 
 To manually run the python unit tests, cd to `python/sparktk/tests` and run `runtests.sh`
 
@@ -57,4 +57,4 @@ To manually run the python unit tests, cd to `python/sparktk/tests` and run `run
 
 1. Scala docs are built with `mvn scala:doc`  (output found in `spark-tk/core/target/site/scaladocs`)
 
-2. For the Python docs, see the `spark-tk/python/sparktk/doc/README.md`
+2. For the Python docs, see the [`spark-tk/python/sparktk/doc/README.md`](https://github.com/trustedanalytics/spark-tk/blob/master/python/sparktk/doc/README.md)
