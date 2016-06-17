@@ -41,7 +41,9 @@ or `pip2.7 install -r /path/to/spark-tk/python/requirements.txt`
 
 (Note: ideally you should use the same py4j that pyspark is using)
 
-If you start up your python interpreter from the spark-tk/python folder, you'll be fine.  Otherwise, sparktk needs to be in the $PYTHONPATH or symlinked as shown above.
+If you start up your python interpreter from the spark-tk/python folder, you'll be fine.  Otherwise, sparktk needs to be in the $PYTHONPATH or symlinked as shown above.  Here it is from the spark-tk root folder:
+
+`sudo ln -s $PWD/python/sparktk /usr/lib/python2.7/site-packages/sparktk`
 
 ## Run Tests
 
