@@ -3,7 +3,7 @@ Welcome to the spark-tk wiki!
 
 # Getting Started
 
-## "from source code"
+## Run "from source code"
 
 To get spark-tk off the ground, we have to establish its dependencies.
 
@@ -33,7 +33,7 @@ Do pyspark first.  Usually pyspark is sitting in your spark installation.  There
 
 `sudo ln -s /opt/cloudera/parcels/CDH/lib/spark/python/pyspark /usr/lib/python2.7/site-packages/pyspark`
 
-For you other dependencies, use pip2.7 to install. 
+For your other dependencies, use pip2.7 to install. 
 
 `pip2.7 install decorator`
 
@@ -43,3 +43,18 @@ or `pip2.7 install -r /path/to/spark-tk/python/requirements.txt`
 
 If you start up your python interpreter from the spark-tk/python folder, you'll be fine.  Otherwise, sparktk needs to be in the $PYTHONPATH or symlinked as shown above.
 
+## Run Tests
+
+A quick way to see if things are happy is to build the code and run the tests
+
+`mvn install`
+
+To manually kick off the regression tests, cd to `integration-tests` and run `runtests.sh`  (See the `spark-tk/integration-tests/README.md` for more info)
+
+To manually run the python unit tests, cd to `python/sparktk/tests` and run `runtests.sh`
+
+## Generate API docs
+
+1. Scala docs are built with `mvn scala:doc`  (output found in `spark-tk/core/target/site/scaladocs`)
+
+2. For the Python docs, see the `spark-tk/python/sparktk/doc/README.md`
