@@ -58,3 +58,16 @@ To manually run the python unit tests, cd to `python/sparktk/tests` and run `run
 1. Scala docs are built with `mvn scala:doc`  (output found in `spark-tk/core/target/site/scaladocs`)
 
 2. For the Python docs, see the [`spark-tk/python/sparktk/doc/README.md`](https://github.com/trustedanalytics/spark-tk/blob/master/python/sparktk/doc/README.md)
+
+## Python Usage
+
+The sparktk library requires a SparkContext at runtime to interact with Spark.  To that need, there is a class called `TkContext` which provides the basic entry point to the sparktk library and holds the SparkContext.  So we need to create a TkContext and either give it a SparkContext or tell it how to create one.
+
+    >>> import sparktk
+
+    >>> tc = sparktk.TkContext()  # passing no parameters, this creates a SparkContext based on default config
+
+**Note:** Only one SparkContext can exist per session ("Cannot run multiple SparkContexts at once" --that's Spark's rule, enforced by pyspark)
+
+The `tc` object exposes the library functionality for frames and models, etc.  See the [Example in the spark-tk README.md](https://github.com/trustedanalytics/spark-tk) for a basic look at using the TkContext.
+
