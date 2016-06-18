@@ -9,7 +9,7 @@ To get spark-tk off the ground, we have to establish its dependencies.
 
 #### 1.  Spark - you need it.  
 
-Get it from github https://github.com/apache/spark or use a CDH install or something.  spark-tk likes version 1.6
+Get it from github https://github.com/apache/spark or use a CDH install or something.  spark-tk likes version 1.6  (Actually, right now, it likes Spark 1.5, but it will like 1.6 instead very soon)
 
 #### 2.  The .jars - build them.
 
