@@ -17,11 +17,11 @@ From root spark-tk folder, try to build (without running the tests)
 
 `mvn clean install -DskipTests`
 
-You should see a `core/target/core-1.0-SNAPSHOT.jar` as well as a bunch of jars in `core/target/dependencies`
+You should see a `sparktk-core/target/core-1.0-SNAPSHOT.jar` as well as a bunch of jars in `sparktk-core/target/dependencies`
 
 Now establish the location to the jars
 
-`export SPARKTK_HOME=$PWD/core/target`
+`export SPARKTK_HOME=$PWD/sparktk-core/target`
 
 #### 3.  The python stuff
 
@@ -57,7 +57,7 @@ To manually run the python unit tests, cd to `python/sparktk/tests` and run `run
 
 ## Generate API docs
 
-1. Scala docs are built with `mvn scala:doc`  (output found in `spark-tk/core/target/site/scaladocs`)
+1. Scala docs are built with `mvn scala:doc`  (output found in `spark-tk/sparktk-core/target/site/scaladocs`)
 
 2. For the Python docs, see the [`spark-tk/python/sparktk/doc/README.md`](https://github.com/trustedanalytics/spark-tk/blob/master/python/sparktk/doc/README.md)
 
